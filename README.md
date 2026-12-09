@@ -76,6 +76,7 @@ Right-click the tray icon:
 | **Pause** | The Copilot key goes back to normal until you resume. The icon fades. *Tip: double-click the tray icon to pause / resume.* |
 | **Start with Windows** | Starts the script automatically when you log in, **with no admin pop-up**. Click again to turn it off. |
 | **Exit** | Closes the script. |
+| **Uninstall Copilot2Gemini...** | Removes the saved assistant choice and startup task, then deletes the program file you launched. Installed browser apps stay installed. |
 
 ### ➕ Use ChatGPT, Claude or anything else
 
@@ -119,11 +120,7 @@ flowchart TD
 
 ## 🗑️ Uninstall
 
-1. Right-click the tray icon → **untick Start with Windows** *(removes its startup task)*.
-2. Right-click the tray icon → **Exit**.
-3. Delete `Copilot2Gemini.exe` / `.ahk` and `Copilot2Gemini.ini` next to it.
-
-> ⚠️ **Already deleted it?** The startup task is left behind. Press `Win + R` → `taskschd.msc` → right-click **Copilot2Gemini (AutoHotkey)** → **Delete**.
+Right-click the tray icon → **Uninstall Copilot2Gemini...** and confirm. It removes the startup task and `Copilot2Gemini.ini`, then deletes the `.exe` or `.ahk` file you launched. It does not uninstall Gemini, ChatGPT, or other browser apps installed separately.
 
 ---
 
